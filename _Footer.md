@@ -1,0 +1,1 @@
+2016 &copy; All rights reserved by Muntashir Akon.
