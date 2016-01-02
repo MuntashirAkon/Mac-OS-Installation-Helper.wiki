@@ -1,0 +1,2 @@
+## Welcome to the Mac OS Installation Helper wiki!
+Here you can find tutorials on how to install and configure OS X El Capitan on any laptop computers. All the test is based on the users and may be found corresponding discussion on the [issues](https://github.com/MuntashirAkon/Mac-OS-Installation-Helper/issues) section. If you do not able to find any tutorial for your laptop, you should follow the general method described in [our website](http://muntashirakon.github.io/Mac-OS-Installation-Helper/).
