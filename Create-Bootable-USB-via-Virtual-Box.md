@@ -12,6 +12,6 @@
 # Create Bootable USB
 - Login (create an account, if you don't have one) to the Apple `App Store`
 - Download `El Capitan` (by searching)
-- Follow along with [this tutorial](http://muntashirakon.github.io/Mac-OS-Installation-Helper/) for laptops (or if you have any tutorial for your device)
+- Follow along with [this tutorial](http://muntashirakon.github.io/Mac-OS-Installation-Helper/) for Laptops & [this tutorial](http://www.tonymacx86.com/el-capitan-desktop-guides/172672-unibeast-install-os-x-el-capitan-any-supported-intel-based-pc.html) for Desktops (or if you have any tutorial for your device)
 
 Now you should have a bootable USB to install El Capitan in your PC.
