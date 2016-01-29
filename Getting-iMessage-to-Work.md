@@ -21,7 +21,10 @@
 - Copy the output and paste it in the `SmUUID` field.
 - Save the file.
 ## Configuring (and/or Wiping) System
-- Download <a href="https://raw.githubusercontent.com/MuntashirAkon/Mac-OS-Installation-Helper/master/CommonTools/imessage_helper.sh" download>this script</a> and run it in the Terminal like this: `cd ~/Downloads && chmod 755 imessage_helper.sh && bash imessage_helper.sh`.
+- Download <a href="https://raw.githubusercontent.com/MuntashirAkon/Mac-OS-Installation-Helper/master/CommonTools/imessage_helper.sh" download>this script</a> and run it in the Terminal like this:
+```shell
+cd ~/Downloads && chmod 755 imessage_helper.sh && bash imessage_helper.sh
+```
 - Open `Disk Utility.app` and click on `first aid`.
 - Now restart.
 
